@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": ["BIB", "ICI", "WFW"],
+	"key": {
+		"B": {"item": "minecraft:black_dye"},
+		"I": {"item": "minecraft:iron_ingot"},
+		"C": {"item": "minecraft:copper_ingot"},
+		"W": {"item": "minecraft:iron_block"},
+		"F": {"item": "minecraft:furnace"}
+	},
+	"result": {"id": "motorcycle:motorcycle"}
+}

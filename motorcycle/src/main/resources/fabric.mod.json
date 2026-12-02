@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "motorcycle",
+	"version": "${version}",
+	"name": "Motorcycle",
+	"description": "A rideable cruiser motorcycle with two seats.",
+	"authors": ["Motorcycle contributors"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.moto.motorcycle.MotorcycleMod"],
+		"client": ["dev.moto.motorcycle.client.MotorcycleClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
