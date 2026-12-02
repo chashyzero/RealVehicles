@@ -1,0 +1,10 @@
+{
+	"item.motorcycle.motorcycle": "Motorcycle",
+	"item.motorcycle.fuel_can": "Fuel Can",
+	"entity.motorcycle.motorcycle": "Motorcycle",
+	"itemGroup.motorcycle": "Motorcycle",
+	"key.motorcycle.shift_up": "Shift Up",
+	"key.motorcycle.shift_down": "Shift Down",
+	"key.category.motorcycle": "Motorcycle",
+	"hud.motorcycle.gear.neutral": "N"
+}
